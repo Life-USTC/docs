@@ -1,25 +1,17 @@
 ---
-description: 选择适合自己的 Life@USTC 使用方式，查看 iPhone、iPad、QQ 机器人、命令行和 MCP 的配置入口。
+description: 在手机浏览器、iPhone 应用、QQ、终端和支持 MCP 的客户端使用 Life@USTC。
 ---
 
 # 在其他设备上使用
 
-想看下一节课，手机浏览器打开 [Life@USTC](https://life-ustc.tiankaima.dev/) 就可以。如果常用的工具不同，可以从下面选一个入口。
+查课表、收藏的班级、作业和待办时，用同一个 Life@USTC 账号登录各客户端。查看结果和网页版不一致时，先核对账号、学期和查询日期。
 
-## iPhone 和 iPad
+| 想做什么 | 使用方式 |
+| --- | --- |
+| 在手机上查课表、找教室或看通知 | [手机浏览器和 iPhone 应用](mobile.md) |
+| 把课程和日程放进系统日历 | [订阅个人日历](calendar.md) |
+| 在 QQ 私聊里问下一节课、收考试提醒 | [QQ 机器人 Presto](bot.md) |
+| 在终端里筛选课程、看待办，或把结果交给脚本 | [命令行](cli.md) |
+| 在 ChatGPT、Claude 或 Codex 对话里查询校园信息和个人日程 | [通过 MCP 连接](mcp.md) |
 
-到[移动应用指南](https://life-ustc.tiankaima.dev/usage/mobile)查看下载方式。登录后，找一门已收藏的班级，对照网页版核对课表。如果只想在系统日历看上课时间，也可以直接[订阅日历](calendar.md)。
-
-## QQ
-
-按[机器人使用指南](https://life-ustc.tiankaima.dev/usage/bot)完成连接，先在私聊里试查自己的课表。需要帮助时，说明你使用的指令和看到的提示，避免公开发送绑定信息。
-
-## 命令行
-
-在电脑上打开[命令行指南](https://life-ustc.tiankaima.dev/usage/cli)，选择适合系统的安装方式，按页面示例登录和查询课程。复制命令前先替换示例参数，分享终端输出时隐藏令牌和个人信息。
-
-## ChatGPT 与 Claude
-
-打开 [MCP 连接指南](https://life-ustc.tiankaima.dev/usage/mcp)，选择你使用的客户端，按对应步骤添加连接。授权前核对账户和权限范围，再试问「我明天有哪些课？」。若没有结果，先检查网页版相同日期的日程。
-
-安装命令和连接地址以对应指南的当前版本为准。
+更换设备或停止使用某个客户端时，可以退出该客户端。要撤销它在 Life@USTC 的访问权限，请在网页的「设置 → 已授权应用」里选择对应应用。撤销后再次连接需要重新授权。详见[账号安全与授权](security.md)。

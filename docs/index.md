@@ -1,6 +1,6 @@
 ---
 title: 科大生活，尽在一处
-description: 从第一张课表开始，了解如何在 Life@USTC 收藏班级、订阅手机日历、查看考试、查校车和找教室。
+description: 从第一张课表开始，了解如何在 Life@USTC 管理班级、订阅日历、设置消息提醒、查校车和找教室。
 hide:
   - toc
   - navigation
@@ -9,47 +9,77 @@ hide:
 
 <div class="cover" markdown="1">
 
-<span class="edition">LIFE@USTC　 /　 使用指南</span>
-
 # 科大生活，尽在一处
 
 新学期，先把选课结果变成课表。出门前查一班校车，到教学楼再找教室。
 
-[从第一张课表开始](timetable.md){ .md-button .md-button--primary }
+[设置课表](timetable.md){ .md-button .md-button--primary }
 [打开 Life@USTC ↗](https://life-ustc.tiankaima.dev/){ .md-button }
 
 </div>
 
-## 今天想做什么？
+## 把课表放进常用日历
+
+先在 Life@USTC [复制订阅链接](calendar.md)，再选你平时用的日历，按步骤添加并核对下一节课。
+
+- [Apple 日历](calendar-apple.md) · iPhone、iPad 和 Mac
+- [Google 日历](calendar-google.md) · 电脑添加，手机同步
+- [Outlook](calendar-outlook.md) · 网页版和 Windows
+
+## 按功能查阅
 
 <div class="guide-grid" markdown="1">
 
--   [把班级加入课表](timetable.md)
+<section markdown="1">
 
-    分清课程和班级，一次导入整学期的选课结果。
+### 安排一周
 
--   [订阅到手机日历](calendar.md)
+[查课程和教师](courses.md) · [收藏班级](timetable.md) · [看日程](schedule.md) · [作业与待办](tasks.md) · [核对考试](exams.md)
 
-    复制私人链接，让上课安排出现在日历里。
+</section>
 
--   [跟进作业与待办](tasks.md)
+<section markdown="1">
 
-    查看班级作业，为自己的任务设定截止时间。
+### 出门上课
 
--   [核对考试安排](exams.md)
+[查校车和返程](travel.md) · [定位教室](map.md) · [看天气](weather.md) · [置顶常用网站](links.md)
 
-    查个人考试和全校日历，核对时间、考场和班级。
+</section>
 
--   [查校车与找教室](travel.md)
+<section markdown="1">
 
-    查下一班车的上车点，在校园地图上定位教室。
+### 跟进校园动态
 
--   [查通知与收藏活动](activities.md)
+[搜索全站](search.md) · [订阅公告关键词](news.md) · [收藏第二课堂活动](activities.md) · [设置提醒](notifications.md)
 
-    找到通知原文，核对报名时间，把活动加入日程。
+</section>
+
+<section markdown="1">
+
+### 设置我的页面
+
+[登录与资料](account.md) · [调整首页卡片](home.md) · [切换外观和语言](preferences.md) · [安全与授权](security.md)
+
+</section>
+
+<section markdown="1">
+
+### 一起补充信息
+
+[编辑课程简介](editing.md) · [评论与回复](community.md) · [管理上传的附件](files.md)
+
+</section>
+
+<section markdown="1">
+
+### 更多客户端
+
+[如何选择](clients.md) · [手机和平板](mobile.md) · [QQ 机器人](bot.md) · [命令行](cli.md) · [AI 助手与 MCP](mcp.md)
+
+</section>
 
 </div>
 
-## 还有这些入口
+## 帮助与更新
 
-[手机应用、QQ、命令行与 AI 助手](clients.md)　 · 　[常见问题](faq.md)　 · 　[校内常用网站 ↗](https://life-ustc.tiankaima.dev/catalog/links)
+遇到课表为空、日历重复或收不到提醒时，先查[常见问题](faq.md)。想了解最近增加了哪些功能，可以看[更新日志](changelog.md)。
