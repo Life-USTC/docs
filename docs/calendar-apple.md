@@ -1,44 +1,33 @@
 ---
-description: 在 iPhone、iPad 和 Mac 的 Apple 日历中订阅 Life@USTC，选择 iCloud 同步范围、查看刷新设置并取消订阅。
+description: 在 iPhone、iPad 和 Mac 上订阅课表，选择 iCloud 同步、刷新频率或取消订阅。
 ---
 
 # 在 Apple 日历中订阅
 
-在 Life@USTC [复制订阅链接](calendar.md#copy-link)后，打开系统自带的 **日历** App。想在多台 Apple 设备共用一份订阅，可以把日历添加到 iCloud，再在其他设备上用同一 Apple 账户查看。
+在 Life@USTC [复制订阅链接](calendar.md#copy-link)。用手机时，也可以在[站内日历](https://life-ustc.tiankaima.dev/workspace/calendar)点 **更多日历操作 → 复制日历链接**。
+
+![手机网页版的日历操作菜单](assets/screens/calendar-mobile.webp){ width="395" height="275" loading="lazy" }
 
 ## iPhone 和 iPad
 
-1. 在 **日历** App 中打开 **日历**列表，点 **添加日历** → **添加订阅日历**。
-2. 粘贴完整网址。iOS 或 iPadOS 26 及更新版本上点 **查找**，18 及更早版本上点 **订阅**。
-3. 为日历取一个方便识别的名字，例如「Life@USTC 课表」，再选一种颜色。要同步到其他设备，把 **账户**设为 **iCloud**。
-4. 点 **完成**或 **添加**。回到日历列表，确认这份日历旁边有勾号，再打开已知有课的一天核对安排。
-
-[Apple 支持：使用 iCloud 日历订阅](https://support.apple.com/zh-cn/102301)
-
-可以从 **日历**列表中点新日历旁的信息按钮 **ⓘ**，查看名称、颜色和可用的通知设置。
+1. 打开系统 **日历**，点 **日历 → 添加日历 → 添加订阅日历**。
+2. 粘贴网址，点 **查找**。在 iOS 或 iPadOS 18 及更早版本点 **订阅**。
+3. 取名「Life@USTC 课表」，选颜色。多台设备共用时，**账户**选 **iCloud**。
+4. 点 **完成**或**添加**，勾选新日历，核对下一节课。
 
 ## Mac
 
-1. 打开 **日历**，在屏幕顶部的菜单栏点 **文件** → **新建日历订阅**。
-2. 粘贴网址，点 **订阅**。
-3. 设置名称和颜色。在 **位置**选 **iCloud**，日历就能随账户同步到其他设备。选 **我的 Mac** 会只保存在这台 Mac 上。
-4. 在 **自动刷新**里选择更新频率，再点 **好**或 **确定**。
-5. 确认左栏勾选了这份日历。如果左栏未展开，点 **显示** → **显示日历列表**。
+1. 打开 **日历 → 文件 → 新建日历订阅**。
+2. 粘贴网址，点 **订阅**，设置名称和颜色。
+3. **位置**选 **iCloud** 可跨设备查看，选 **我的 Mac** 只保存在本机。
+4. 选 **自动刷新**频率，确认后在左侧勾选日历。
 
-之后可以按住 Control 键点订阅名称，选择 **显示简介**，调整自动刷新频率。需要手动检查更新时，点菜单栏里的 **显示** → **刷新日历**。 [Apple 支持：在 Mac 上刷新日历](https://support.apple.com/zh-cn/guide/calendar/icl1024/mac)
+按住 Control 点日历名称，选 **显示简介** 可修改刷新频率。手动刷新用 **显示 → 刷新日历**。
 
-## 其他设备上没显示
+## 同步与退订
 
-1. 先在添加订阅的设备上确认日历已保存到 **iCloud**。如果它在 **我的 Mac** 下，可把位置改为 **iCloud**。如果没有可用的更改选项，可以用同一链接在 iCloud 下添加一份，再移除本地订阅。
-2. 检查其他设备是否登录了同一个 Apple 账户，并已开启 iCloud 的日历同步。
-3. 在其他设备的「日历」列表中确认已勾选订阅。在 iPhone 或 iPad 上，可以从日历列表顶部向下轻扫，等列表刷新后再检查。
+- **其他设备没显示**，检查订阅是否存入 iCloud，各设备是否使用同一 Apple 账户并启用日历同步。
+- **暂时隐藏**，取消勾选日历。
+- **退订**，在 iPhone 或 iPad 点日历旁的 ⓘ，在 Mac 上按住 Control 点日历名称，选择 **取消订阅**或**删除日历**。
 
-[Apple 支持：排查 iCloud 日历同步问题](https://support.apple.com/zh-cn/102543)
-
-## 隐藏或取消订阅
-
-- **暂时隐藏**。在日历列表里取消勾选该日历。
-- **iPhone 或 iPad 上取消订阅**。打开日历列表，点相应日历旁的 **ⓘ**，选择 **取消订阅**或相应的 **删除日历**操作并确认。 [Apple 支持：移除 iPhone 上的日历](https://support.apple.com/zh-cn/102444)
-- **Mac 上取消订阅**。按住 Control 键点左栏里的订阅名称，选择 **取消订阅**或 **删除**并确认。 [Apple 支持：在 Mac 上移除日历](https://support.apple.com/zh-cn/guide/calendar/icl1005/mac)
-
-如果希望之前复制的私人链接也不能再用，请在 Life@USTC [轮换链接](calendar.md#replace-private-link)。
+[Apple 订阅说明](https://support.apple.com/zh-cn/102301) · [排查同步问题](https://support.apple.com/zh-cn/102543) · [更换私人链接](calendar.md#replace-private-link)

@@ -1,44 +1,33 @@
 ---
-description: 添加或移除通行密钥，检查 Life@USTC 登录会话、账户活动和应用权限，处理私人日历链接泄露。
+description: 管理 Life@USTC 通行密钥、登录会话和应用权限，处理私人日历链接泄露。
 ---
 
 # 登录安全与应用授权
 
-从网页右上角头像进入 **设置**。如果曾借用别人的设备登录、连接过不再使用的应用，或误分享了私人日历链接，可以在这里收回对应的访问权限。
-
 ## 用通行密钥登录 { #passkey }
 
-1. 在准备使用的设备上登录 Life@USTC，打开[关联账户](https://life-ustc.tiankaima.dev/account/settings/accounts)。
-2. 找到 **通行密钥**，填一个好辨认的名称，例如「实验室笔记本」，点 **添加通行密钥**。
-3. 按系统提示确认，例如使用指纹、面容、设备 PIN 或安全密钥。完成后，列表会显示你刚填的名称和创建时间。
-4. 下次打开[登录页](https://life-ustc.tiankaima.dev/account/sign-in)，选 **使用通行密钥登录**，按系统提示验证后核对你的昵称和 ID。
+在[关联账户](https://life-ustc.tiankaima.dev/account/settings/accounts)输入便于辨认的名称，点 **添加通行密钥**，按设备提示确认。下次在[登录页](https://life-ustc.tiankaima.dev/account/sign-in)选 **使用通行密钥登录**。
 
-可以在列表里重命名密钥，方便区分设备。丢失设备或停用某个密钥时，在对应项点 **删除** 并确认。删除前先确认还有另一种可用的登录方式。若页面提醒登录时间过长，请重新登录后再修改。找不到添加或登录按钮时，可以换支持通行密钥的浏览器，或使用已关联的 USTC、GitHub 或 Google 账户。
+![通行密钥的名称输入框和添加入口](assets/screens/security-passkeys.webp){ width="737" height="311" loading="lazy" }
 
-## 查看活动与退出其他设备
+可在密钥列表重命名或删除。删除前请保留可用的其他登录方式。提示重新登录时，先从原方式进入再操作。
 
-打开[安全活动](https://life-ustc.tiankaima.dev/account/settings/security)。在活动记录里可以核对登录、资料修改、通行密钥变更及应用授权等操作。网络地址会脱敏，设备信息显示浏览器和系统类别。
+## 退出其他设备
 
-在 **登录会话** 中核对设备和登录时间。列表用 **当前会话** 标记正在操作的会话，时间按上海时区显示。
+在[安全活动](https://life-ustc.tiankaima.dev/account/settings/security)查看操作记录和 **登录会话**。点所在行 **撤销会话** 可退出对应设备，点 **撤销其他会话** 可保留当前浏览器。**撤销全部会话**也会退出当前浏览器。
 
-| 要做的事 | 怎么选 |
-| --- | --- |
-| 退出某台设备或某个浏览器 | 在对应记录中选择 **撤销会话** 并确认。 |
-| 保持当前浏览器登录，退出其余会话 | 选择 **撤销其他会话** 并确认。 |
-| 退出所有会话 | 选择 **撤销全部会话** 并确认。当前浏览器也会返回登录页。 |
+![登录会话中的当前设备标记和会话撤销按钮](assets/screens/security-sessions.webp){ width="737" height="228" loading="lazy" }
 
-撤销后，可以回来核对该会话是否已从列表移除。若看到自己没有做过的操作，也请检查[关联账户](account.md)和下面的应用授权。
+## 收回应用权限
 
-## 查看或撤销应用的授权
+在[已授权应用](https://life-ustc.tiankaima.dev/account/settings/authorizations)核对名称、权限范围和最近使用。点 **撤销授权** 并确认，再检查该应用是否已移除。需要恢复时，从[客户端](clients.md)重新授权。
 
-连接 QQ 机器人、命令行工具或 AI 助手时，授权页面会列出应用申请的权限。先核对应用名称与请求的权限。如果页面提供勾选项，可以只保留所需权限，例如只查课表时保留相应的读取权限。
-
-1. 打开[已授权应用](https://life-ustc.tiankaima.dev/account/settings/authorizations)。找到对应应用，查看 **权限范围**、最近授权和使用记录。
-2. 不再使用某个应用或不认识它时，选择 **撤销授权** 并确认。该应用随后无法继续通过这次授权访问 Life@USTC。
-3. 回到列表确认该项已移除。以后还想用该应用时，可以从[对应客户端](clients.md)重新连接并选择权限。
+![撤销演示应用访问权限的确认窗口](assets/screens/security-authorizations.webp){ width="385" height="168" loading="lazy" }
 
 ## 轮换私人日历链接
 
-分享时如果误发了私人地址，在[安全活动](https://life-ustc.tiankaima.dev/account/settings/security)找到 **个人日历链接 → 轮换私人日历链接** 并确认。旧地址立即失效，使用它的应用会停止更新。
+误分享链接时，到[安全活动](https://life-ustc.tiankaima.dev/account/settings/security)点 **轮换私人日历链接**，确认后旧地址立即失效。
 
-回到[我的班级](https://life-ustc.tiankaima.dev/catalog/sections?list=saved&calendarLink=1)复制新链接。按[日历订阅指南](calendar.md)移除旧订阅，添加新地址，再核对一节已知课程。旧客户端可能仍暂存之前获取的日程，新链接只添加到自己使用的日历。
+![安全活动中的轮换私人日历链接按钮](assets/screens/security-calendar.webp){ width="737" height="151" loading="lazy" }
+
+去[我的班级](https://life-ustc.tiankaima.dev/catalog/sections?list=saved&calendarLink=1)复制新链接，在自己的日历中[移除旧订阅并添加新地址](calendar.md)。

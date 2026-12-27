@@ -35,3 +35,26 @@
   .guide-grid { grid-template-columns: 1fr; gap: .5rem; }
   .md-typeset .cover .md-button { padding: .4rem .55rem; margin-right: .1rem; }
 }
+
+.calendar-start { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; margin: 2rem 0; }
+.calendar-start > p { max-width: 44%; margin: 0; }
+.md-typeset .calendar-start h2 { margin-top: 0; }
+
+.md-typeset img[src*="assets/screens/"] {
+  display: block;
+  height: auto;
+  border-radius: .45rem;
+  box-shadow: 0 0 0 1px var(--md-default-fg-color--lightest);
+}
+.guide-shot { display: block; max-width: 100%; cursor: zoom-in; border-radius: .45rem; }
+.guide-shot:hover, .guide-shot:focus-visible { outline: 2px solid var(--md-typeset-a-color); outline-offset: 2px; }
+.shot-viewer { max-width: 94vw; max-height: 90dvh; margin: auto; padding: 0; border: none; border-radius: .45rem; cursor: zoom-out; }
+.shot-viewer::backdrop { background: rgb(0 0 0 / 70%); }
+.shot-viewer img { display: block; max-width: max(94vw, 36rem); }
+.shot-viewer button { position: fixed; top: .6rem; right: .6rem; padding: .4rem .65rem; border-radius: .4rem; background: white; color: #155b51; cursor: pointer; }
+html:has(.shot-viewer[open]) { overflow: hidden; }
+
+@media (max-width: 700px) {
+  .calendar-start { display: block; }
+  .calendar-start > p { max-width: 100%; }
+}

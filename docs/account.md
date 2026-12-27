@@ -4,43 +4,33 @@ description: 登录 Life@USTC，设置公开昵称、ID 和头像，关联 USTC�
 
 # 登录与个人资料
 
-登录后，你可以收藏班级和活动、管理个人日程、接收提醒和参与讨论。查课程、校车等公开信息可以直接浏览。
-
 ## 登录与首次设置
 
-1. 打开[登录页面](https://life-ustc.tiankaima.dev/account/sign-in)，选择 **使用 USTC 登录**、**使用 GitHub 登录** 或 **使用 Google 登录**，在对应页面核对账户并完成登录。已经添加通行密钥的用户也可以[用通行密钥登录](security.md#passkey)。
-2. 首次登录时，在 **完善个人信息** 中填写昵称和 ID。可以选择已有头像，上传一张 5 MB 以内的 JPG、PNG、WebP 或 AVIF，也可以暂时留空。头像显示不对时，可以用 **从登录账户更新资料** 重新获取，昵称和 ID 会保留。
-3. 点击 **继续**。想现在建立课表，可以按引导[批量收藏班级](timetable.md)，也可以 **暂时跳过**，稍后再添加。
-4. 设置完成后，点进刚才想用的功能。页面右上角的头像菜单会显示你当前的昵称和 ID。
+在[登录页](https://life-ustc.tiankaima.dev/account/sign-in)选择 USTC、GitHub、Google 或已添加的[通行密钥](security.md#passkey)。首次登录先填昵称和 ID，再按引导[收藏班级](timetable.md)，也可以暂时跳过。
 
-换电脑或清除浏览器数据后，用此前已经关联的登录方式进入同一个 Life@USTC 账户。登录后突然出现首次设置、看不到原来的班级收藏时，先点头像确认当前账户。可以选 **登出**，再用以前的方式重新登录。
+![登录页上的 USTC、GitHub、Google 和通行密钥入口](assets/screens/account-sign-in.webp){ width="385" height="315" loading="lazy" }
 
-## 修改昵称、ID 或头像
+换设备后用原来关联的方式登录。如果没看到原来的收藏，先在头像菜单核对当前 ID。
 
-登录后点击右上角头像，进入 **设置 → 个人资料**，修改后点 **保存更改**。也可以直达[编辑资料](https://life-ustc.tiankaima.dev/account/settings/profile)。
+## 修改个人资料
 
-| 选项 | 保存后的效果 |
-| --- | --- |
-| 昵称 | 显示在个人主页和评论旁。可以用常用称呼。 |
-| ID | 用在公开主页的地址中。限 1 至 20 个小写字母、数字或连字符 `-`，不能用保留名称 `id`。如果提示已占用，换一个再保存。改过 ID 后，请更新你分享过的主页链接。 |
-| 头像 | 页面列出可选头像时，选中其中一张即可先预览。保存后应用到个人主页和站内头像。 |
+头像 → **设置 → [个人资料](https://life-ustc.tiankaima.dev/account/settings/profile)**。选可用头像，修改昵称和 ID 后点 **保存更改**，再到 **个人主页** 核对。
 
-在头像菜单中选 **个人主页**，可以核对修改后的资料。主页可被其他人访问，展示昵称、ID、头像和贡献统计。改回昵称或切回原头像时，再编辑并保存一次即可。
+![个人资料的头像预览、昵称、ID 和保存按钮](assets/screens/account-profile.webp){ width="737" height="372" loading="lazy" }
 
-## 增加或断开登录方式
+- 昵称、头像和 ID 公开可见。ID 限 1–20 个小写字母、数字或连字符，不能用 `id`。改 ID 后请更新已分享的主页地址。
+- 首次设置可上传不超过 5 MB 的 JPG、PNG、WebP 或 AVIF 图片。
 
-例如，你原来用 USTC 登录，想让 GitHub 也可以打开同一份课表。
+## 关联登录方式
 
-1. 先用原来的方式登录，再进入[关联账户](https://life-ustc.tiankaima.dev/account/settings/accounts)。
-2. 找到 GitHub，点 **连接**，在跳转页面确认你要绑定的 GitHub 账户。两种登录方式使用相同邮箱时，也需要从这里主动关联。
-3. 回到设置后确认提供商显示 **已连接**。可以保留当前浏览器会话，再用另一个浏览器验证新方式能否进入同一个 ID 和同一份课表。
+先用原来的方式登录，前往[关联账户](https://life-ustc.tiankaima.dev/account/settings/accounts)，点所需方式旁的 **连接**，授权后确认显示 **已连接**。之后可用新方式登录同一个账户。
 
-不再使用某个提供商时，在它旁边点 **断开连接** 并确认。请至少保留一种仍可使用的登录方式。修改登录方式时如果页面要求重新登录，先用当前可用方式重新登录，再回到这里操作。
+![GitHub、Google 和 USTC 各自的连接按钮](assets/screens/account-linked.webp){ width="737" height="251" loading="lazy" }
 
-通过 USTC 登录后，**关联账户** 内的 **USTC 身份信息** 可以查看上次同步时间和已取得的标识。该区域只有你可见。需要更新时，可重新通过 USTC 登录。
+在原处点 **断开连接** 可解除绑定。请保留至少一种可用方式，按页面提示重新登录后再变更。USTC 身份信息仅自己可见，重新通过 USTC 登录即可同步。
 
 ## 删除账户
 
-如果只是暂时离开这台设备，从头像菜单选 **登出** 即可。
+重新登录后进入[危险操作](https://life-ustc.tiankaima.dev/account/settings/danger)，点击 **删除账户**，输入 `DELETE` 确认。操作不可撤销，会移除资料、班级日程和收藏，解除登录绑定。仅退出设备可在头像菜单点 **登出**。
 
-确定要永久删除 Life@USTC 账户时，重新登录后进入[危险操作](https://life-ustc.tiankaima.dev/account/settings/danger)。选择 **删除账户**，核对弹窗提示，输入大写的 `DELETE` 并确认。删除无法撤销，个人资料、班级日程和收藏会移除，登录方式会解除绑定。保留的审计及封禁记录会移除你的账户标识。有关个人信息处理的说明见[隐私政策](https://life-ustc.tiankaima.dev/privacy)。
+![删除账户时要求输入 DELETE 并确认的弹窗](assets/screens/account-delete.webp){ width="385" height="264" loading="lazy" }
