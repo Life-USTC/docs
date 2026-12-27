@@ -1,32 +1,62 @@
 [project]
 site_name = "Life@USTC 使用指南"
 site_url = "https://docs.life-ustc.tiankaima.dev/"
-site_description = "从收藏班级到订阅日历，学习使用 Life@USTC 安排课程、管理待办、查校车和找教室。"
+site_description = "按步骤设置 Life@USTC 课表、日历订阅和消息提醒，查询考试、校车、教室与校园活动。"
 extra_css = ["assets/guide.css"]
 nav = [
   { "使用指南" = "index.md" },
   { "课程与日程" = [
     { "把班级加入课表" = "timetable.md" },
-    { "订阅到手机日历" = "calendar.md" },
-    { "跟进作业与待办" = "tasks.md" },
-    { "核对考试安排" = "exams.md" },
+    { "课程与教师" = "courses.md" },
+    { "查看日程" = "schedule.md" },
+    { "作业与待办" = "tasks.md" },
+    { "考试安排" = "exams.md" },
+    { "协作编辑简介" = "editing.md" },
+    { "评论与讨论" = "community.md" },
+  ] },
+  { "订阅日历" = [
+    { "选择和复制订阅链接" = "calendar.md" },
+    { "Apple 日历" = "calendar-apple.md" },
+    { "Google 日历" = "calendar-google.md" },
+    { "Outlook" = "calendar-outlook.md" },
   ] },
   { "校园生活" = [
-    { "查校车与找教室" = "travel.md" },
-    { "查通知与收藏活动" = "activities.md" },
+    { "校车时刻表" = "travel.md" },
+    { "校园地图与教室" = "map.md" },
+    { "天气" = "weather.md" },
+    { "常用链接" = "links.md" },
+    { "新闻与公告" = "news.md" },
+    { "第二课堂活动" = "activities.md" },
+    { "全站搜索" = "search.md" },
   ] },
-  { "更多帮助" = [
-    { "在其他设备上使用" = "clients.md" },
+  { "账号与设置" = [
+    { "登录与个人资料" = "account.md" },
+    { "首页布局" = "home.md" },
+    { "外观与语言" = "preferences.md" },
+    { "消息与提醒" = "notifications.md" },
+    { "我的上传" = "files.md" },
+    { "安全与授权" = "security.md" },
+  ] },
+  { "更多客户端" = [
+    { "选择客户端" = "clients.md" },
+    { "手机和平板" = "mobile.md" },
+    { "QQ 机器人" = "bot.md" },
+    { "命令行" = "cli.md" },
+    { "AI 助手与 MCP" = "mcp.md" },
+  ] },
+  { "帮助与更新" = [
     { "常见问题" = "faq.md" },
+    { "更新日志" = "changelog.md" },
   ] },
 ]
 
 [project.theme]
+variant = "classic"
 language = "zh"
 logo = "assets/logo.png"
 favicon = "assets/logo.png"
-font = false
-features = ["navigation.sections", "navigation.expand", "navigation.footer", "navigation.top", "search.highlight", "toc.follow"]
+font = { text = "Fira Sans", code = "Fira Mono" }
+features = ["navigation.tabs", "navigation.sections", "navigation.footer", "navigation.top", "search.highlight", "toc.follow"]
 
 [[project.theme.palette]]
 scheme = "default"
@@ -46,6 +76,7 @@ toggle.name = "切换到浅色模式"
 admonition = {}
 attr_list = {}
 md_in_html = {}
+tables = {}
 toc.permalink = true
 pymdownx.details = {}
 pymdownx.superfences = {}
