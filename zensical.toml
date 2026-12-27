@@ -1,0 +1,51 @@
+[project]
+site_name = "Life@USTC 使用指南"
+site_url = "https://docs.life-ustc.tiankaima.dev/"
+site_description = "从收藏班级到订阅日历，学习使用 Life@USTC 安排课程、管理待办、查校车和找教室。"
+extra_css = ["assets/guide.css"]
+nav = [
+  { "使用指南" = "index.md" },
+  { "课程与日程" = [
+    { "把班级加入课表" = "timetable.md" },
+    { "订阅到手机日历" = "calendar.md" },
+    { "跟进作业与待办" = "tasks.md" },
+    { "核对考试安排" = "exams.md" },
+  ] },
+  { "校园生活" = [
+    { "查校车与找教室" = "travel.md" },
+    { "查通知与收藏活动" = "activities.md" },
+  ] },
+  { "更多帮助" = [
+    { "在其他设备上使用" = "clients.md" },
+    { "常见问题" = "faq.md" },
+  ] },
+]
+
+[project.theme]
+language = "zh"
+logo = "assets/logo.png"
+favicon = "assets/logo.png"
+font = false
+features = ["navigation.sections", "navigation.expand", "navigation.footer", "navigation.top", "search.highlight", "toc.follow"]
+
+[[project.theme.palette]]
+scheme = "default"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/moon"
+toggle.name = "切换到深色模式"
+
+[[project.theme.palette]]
+scheme = "slate"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun"
+toggle.name = "切换到浅色模式"
+
+[project.markdown_extensions]
+admonition = {}
+attr_list = {}
+md_in_html = {}
+toc.permalink = true
+pymdownx.details = {}
+pymdownx.superfences = {}

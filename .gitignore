@@ -1,0 +1,6 @@
+.venv/
+.cache/
+site/
+.agent-work/
+.worktrees/
+__pycache__/
