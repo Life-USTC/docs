@@ -3,6 +3,7 @@ site_name = "Life@USTC 使用指南"
 site_url = "https://docs.life-ustc.tiankaima.dev/"
 site_description = "按步骤设置 Life@USTC 课表、日历订阅和消息提醒，查询考试、校车、教室与校园活动。"
 extra_css = ["assets/guide.css"]
+extra_javascript = ["assets/screens.js"]
 nav = [
   { "使用指南" = "index.md" },
   { "课程与日程" = [

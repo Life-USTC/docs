@@ -11,20 +11,30 @@ hide:
 
 # 科大生活，尽在一处
 
-新学期，先把选课结果变成课表。出门前查一班校车，到教学楼再找教室。
+从第一张课表开始，安排你的科大生活。
 
 [设置课表](timetable.md){ .md-button .md-button--primary }
 [打开 Life@USTC ↗](https://life-ustc.tiankaima.dev/){ .md-button }
 
 </div>
 
+<div class="calendar-start" markdown="1">
+
+<section markdown="1">
+
 ## 把课表放进常用日历
 
-先在 Life@USTC [复制订阅链接](calendar.md)，再选你平时用的日历，按步骤添加并核对下一节课。
+先[复制订阅链接](calendar.md)，再按设备添加。
 
 - [Apple 日历](calendar-apple.md) · iPhone、iPad 和 Mac
 - [Google 日历](calendar-google.md) · 电脑添加，手机同步
 - [Outlook](calendar-outlook.md) · 网页版和 Windows
+
+</section>
+
+![日历右上角的复制日历链接按钮与当天课程](assets/screens/calendar-desktop.webp){ width="390" height="330" loading="lazy" }
+
+</div>
 
 ## 按功能查阅
 
@@ -82,4 +92,4 @@ hide:
 
 ## 帮助与更新
 
-遇到课表为空、日历重复或收不到提醒时，先查[常见问题](faq.md)。想了解最近增加了哪些功能，可以看[更新日志](changelog.md)。
+[常见问题](faq.md) · [更新日志](changelog.md)

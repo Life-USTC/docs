@@ -1,61 +1,63 @@
 ---
-description: 复制 Life@USTC 日历订阅链接，在 Apple 日历、Google 日历和 Outlook 中查看课表、考试、作业和待办。
+description: 选择个人或单个班级的日历，复制订阅网址，排查重复、缺失和更新延迟。
 ---
 
 # 订阅到其他日历
 
-把 Life@USTC 的日程加到平时用的日历里，就能和其他安排一起看。**通过网址订阅**后，日历应用会定期读取更新。**导入 `.ics` 文件**会把当时的安排复制一份，后续调整需要在原处核对。
+用**网址订阅**，课表变动后日历会自动更新。导入 `.ics` 文件只会复制当时的安排。
 
-## 选择订阅范围 { #scope }
+## 复制个人链接 { #copy-link }
 
-- **个人日历订阅链接**适合把自己的安排放在一起，包括已收藏班级的课表和有日期的考试、未完成且有截止时间的作业与待办，以及有开始时间的已收藏第二课堂活动。
-- **仅此班级**适合只看一门课，包括这个班的课表、有日期的考试和有截止时间的共享作业。
+打开[我的班级](https://life-ustc.tiankaima.dev/catalog/sections?list=saved)，点 **复制日历链接**。窄屏上显示 **日历链接**。
 
-两种订阅都只供查看。要换班、完成待办或调整截止时间，请回 Life@USTC 操作。个人日历会在下次刷新时反映变化，换班或换学期后可以继续用原来的链接。
+![我的班级顶部的批量收藏和日历链接入口](assets/screens/calendar-entry.webp){ width="403" height="221" loading="lazy" }
 
-## 复制订阅链接 { #copy-link }
+在 **个人日历订阅链接** 旁点 **复制**。若提示登录，请登录后重试。图中网址已遮挡。
 
-**订阅个人日历**
+![个人日历订阅弹窗中的复制按钮，网址已遮挡](assets/screens/calendar-personal.webp){ width="577" height="356" loading="lazy" }
 
-1. 登录 Life@USTC，打开[我的班级](https://life-ustc.tiankaima.dev/catalog/sections?list=saved)。如果要同步课表，先[收藏对应班级](timetable.md)。
-2. 点 **复制日历链接**。小屏幕上入口叫 **日历链接**。也可以从[日程页](https://life-ustc.tiankaima.dev/workspace/calendar)打开 **复制日历链接**，小屏幕上先展开日历旁的 **更多日历操作**。
-3. 在弹窗中找到 **个人日历订阅链接**，点旁边的 **复制**。如果自动复制失败，可以手动选中并复制完整网址。如果弹窗要求重新登录，请按照提示操作后再打开。
-
-[直接打开个人日历订阅窗口](https://life-ustc.tiankaima.dev/catalog/sections?list=saved&calendarLink=1){ .md-button }
-
-**只订阅一个班级**
-
-1. 在[班级目录](https://life-ustc.tiankaima.dev/catalog/sections)打开目标班级，核对学期和班号。
-2. 点 **添加到日历**，选择 **仅此班级**，再点 **复制**。这个班级链接可以分享给需要同一份班级安排的同学。
+[直接打开订阅窗口](https://life-ustc.tiankaima.dev/catalog/sections?list=saved&calendarLink=1){ .md-button }
 
 !!! warning "个人链接请勿分享"
-    拿到完整链接的人无需登录就能读取订阅中的日程。只把它粘贴到自己信任的日历服务里。截图求助时请遮住整个网址。
+    任何拿到链接的人都能查看你的日程。只把链接粘贴到可信的日历服务。
 
-## 在常用日历里添加
+## 只订阅一个班级 { #scope }
 
-| 你使用 | 在哪里添加 |
+在[班级目录](https://life-ustc.tiankaima.dev/catalog/sections)打开目标班级，点 **上课安排** 旁的 **添加到日历**。
+
+![上课安排右上方的添加到日历按钮](assets/screens/calendar-section-entry.webp){ width="716" height="230" loading="lazy" }
+
+选 **仅此班级 → 复制**。这个链接可以分享给同班同学。
+
+![班级日历可选仅此班级或个人日历](assets/screens/calendar-section.webp){ width="576" height="392" loading="lazy" }
+
+- **个人日历**包括已收藏班级的课表和考试、有截止时间的未完成作业与待办，以及有开始时间的收藏活动。换班后沿用原链接。
+- **仅此班级**包括该班的课表、已定日期的考试和有截止时间的共享作业。
+
+## 把网址添加到日历
+
+- [Apple 日历](calendar-apple.md) · iPhone、iPad 和 Mac
+- [Google 日历](calendar-google.md) · 电脑添加，手机同步
+- [Outlook](calendar-outlook.md) · 网页版和 Windows
+
+订阅只供查看。请在 Life@USTC 修改安排，再对照[站内日历](schedule.md)核对下一节课。
+
+## 缺课、重复或没更新 { #troubleshooting }
+
+| 情况 | 检查 |
 | --- | --- |
-| iPhone、iPad 或 Mac 上的 Apple 日历 | [在 Apple 日历中订阅](calendar-apple.md) |
-| Google 日历，包括 Android 上的 Google 日历应用 | [在 Google 日历中订阅](calendar-google.md) |
-| Outlook 网页版或 Windows 版 | [在 Outlook 中订阅](calendar-outlook.md) |
-| 其他支持 iCalendar 的应用 | 找到 **通过网址订阅**、**从 URL 添加**或 **Internet 日历**，粘贴完整链接 |
+| 没有课 | 勾选日历，核对[收藏的班级](timetable.md)、学期和上课周。 |
+| 缺少作业 | 看是否已完成或未填截止时间。 |
+| 同一节课出现两次 | 逐个隐藏个人、单班和导入的日历，保留一份订阅。 |
+| 时间差几小时 | 检查显示时区。在合肥可选 `Asia/Shanghai`。 |
+| 网页已更新，订阅还没变 | 确认使用了网址订阅，等待应用刷新。临时调课先查网页。 |
 
-添加后，在应用的日历列表中勾选新日历。选一个确定有课的日期，对照[网页日程](https://life-ustc.tiankaima.dev/workspace/calendar)或班级详情，核对标题、时间和地点。如果打开网址时浏览器下载了文件，回到日历应用里的网址订阅入口粘贴原链接即可。
+## 退订或更换私人链接 { #replace-private-link }
 
-## 日程不全、重复或更新较慢 { #troubleshooting }
+想暂时隐藏，取消勾选即可。想停止同步，在日历应用中移除订阅，站内收藏仍保留。
 
-| 你看到的情况 | 可以这样检查 |
-| --- | --- |
-| 一节课都没显示 | 确认日历列表里勾选了订阅，打开的是有课的一周。若 Life@USTC 网页上也没有，先检查收藏的班级与学期。 |
-| 作业或待办没显示 | 核对它是否有截止时间、是否已完成。对于作业，也请确认相应班级仍在「我的班级」。 |
-| 网页已更新，订阅仍是旧安排 | 应用会按自己的时间刷新。先确认添加方式是网址订阅，再查看对应应用的刷新方法。临近上课或考试时可直接查看 Life@USTC 的安排。 |
-| 同一节课显示两次 | 逐个隐藏个人日历、单班级日历和以前导入的日历，找出重复来源。保留一份能更新的订阅即可。 |
-| 时间差了几个小时 | Life@USTC 的校园安排按北京时间记录。检查日历应用当前使用的显示时区，在合肥可以选择 **北京时间**或 **Asia/Shanghai**。 |
+链接泄露时，打开[安全设置](https://life-ustc.tiankaima.dev/account/settings/security)，点 **轮换私人日历链接 → 确认轮换**。
 
-## 停止订阅或换掉私人链接 { #replace-private-link }
+![轮换前的确认弹窗，旧链接将立即失效](assets/screens/calendar-rotate.webp){ width="385" height="180" loading="lazy" }
 
-- **暂时不显示**。在日历应用里取消勾选这份日历，之后可以随时恢复显示。
-- **停止在这个账号或设备订阅**。按对应应用的步骤移除日历。Life@USTC 上的收藏和待办会保留。
-- **链接误发给别人或需要使旧地址失效**。打开[账户设置的安全页](https://life-ustc.tiankaima.dev/account/settings/security)，在 **个人日历链接**下选 **轮换私人日历链接**，再点 **确认轮换**。旧地址立即失效，已被读取或下载的内容仍可能留在原处。
-
-轮换后，返回「我的班级」复制新链接，在各个使用过旧链接的日历账号里移除旧订阅，再添加新链接。如果多个设备共用同一个云日历账号，先在一台设备处理，再看看其他设备是否已同步。
+旧链接立即失效，已下载的副本仍可能保留。回到[我的班级](#copy-link)复制新链接，替换各日历账户里的旧订阅。

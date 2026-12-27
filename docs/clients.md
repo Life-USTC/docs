@@ -1,17 +1,17 @@
 ---
-description: 在手机浏览器、iPhone 应用、QQ、终端和支持 MCP 的客户端使用 Life@USTC。
+description: 在手机、QQ、终端和支持 MCP 的客户端使用 Life@USTC。
 ---
 
 # 在其他设备上使用
 
-查课表、收藏的班级、作业和待办时，用同一个 Life@USTC 账号登录各客户端。查看结果和网页版不一致时，先核对账号、学期和查询日期。
+从主站侧栏的「应用」进入。查看个人日程和待办时，请使用同一个 Life@USTC 账号。
 
-| 想做什么 | 使用方式 |
-| --- | --- |
-| 在手机上查课表、找教室或看通知 | [手机浏览器和 iPhone 应用](mobile.md) |
-| 把课程和日程放进系统日历 | [订阅个人日历](calendar.md) |
-| 在 QQ 私聊里问下一节课、收考试提醒 | [QQ 机器人 Presto](bot.md) |
-| 在终端里筛选课程、看待办，或把结果交给脚本 | [命令行](cli.md) |
-| 在 ChatGPT、Claude 或 Codex 对话里查询校园信息和个人日程 | [通过 MCP 连接](mcp.md) |
+![主站侧栏的应用入口，包括移动应用、Presto 机器人、AI 助手和命令行](assets/screens/clients-main-menu.webp){ width="255" height="178" loading="lazy" }
 
-更换设备或停止使用某个客户端时，可以退出该客户端。要撤销它在 Life@USTC 的访问权限，请在网页的「设置 → 已授权应用」里选择对应应用。撤销后再次连接需要重新授权。详见[账号安全与授权](security.md)。
+- [手机](mobile.md) · 用浏览器随时查看，或打开已安装的 iPhone 应用。
+- [系统日历](calendar.md) · 订阅课程、考试和其他安排。
+- [QQ 机器人](bot.md) · 在私聊查课表、收提醒。
+- [命令行](cli.md) · 在终端查询和导出。
+- [MCP](mcp.md) · 在 ChatGPT、Claude 或 Codex 对话里查询。
+
+停用客户端时，可在[已授权应用](https://life-ustc.tiankaima.dev/account/settings/authorizations)撤销访问权限。
